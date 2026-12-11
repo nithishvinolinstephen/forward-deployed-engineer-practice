@@ -1,4 +1,4 @@
-# TestLeaf FDE — Week 1 Homework: FastAPI + CSV
+# FDE — Week 1 Homework: FastAPI + CSV
 
 Two FastAPI applications that store data in CSV files (no database, no pandas).
 Each activity runs from its own directory and keeps its own CSV file.
