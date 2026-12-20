@@ -8,7 +8,7 @@ Weekly hands-on exercises for learning to build and ship small backend services 
 |---|---|---|
 | 1 | [week1](week1/) | Two FastAPI apps that store data in CSV files: a Course Enrollment API and an Inventory API. |
 | 2 | [week2/Day3](week2/Day3/) | An Invoice API with approval routing, split into four files by job. |
-| 2 | [week2/expense_api](week2/expense_api/) | Week 2: an Expense Claims API that loads a CSV, validates it and serves it from PostgreSQL. Brief: [Week2_Spec.txt](week2/Week2_Spec.txt). |
+| 2 | [week2/expense_api](week2/expense_api/) | Week 2: an Expense Claims API that loads a CSV, validates it and serves it from PostgreSQL. |
 
 ## Week 1: FastAPI + CSV
 
@@ -42,7 +42,7 @@ The answers to the design questions and the test results are in [ANSWERS.md](wee
 
 ## Week 2: Expense Claims API
 
-A PostgreSQL-backed FastAPI service for company expense claims. The brief is in [Week2_Spec.txt](week2/Week2_Spec.txt).
+A PostgreSQL-backed FastAPI service for company expense claims.
 
 Data flow: `expenses.csv` -> `load_csv.py` -> `expenses.json` -> `seed_db.py` -> PostgreSQL -> API.
 
@@ -101,7 +101,6 @@ Then open http://127.0.0.1:8000/docs to try the endpoints.
 │   ├── activity_2/
 │   └── README.md
 └── week2/
-    ├── Week2_Spec.txt
     ├── Day3/
     │   └── invoice_api/
     └── expense_api/
