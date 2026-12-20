@@ -6,9 +6,9 @@ Weekly hands-on exercises for learning to build and ship small backend services 
 
 | Week | Folder | What's in it |
 |---|---|---|
-| 1 | [week1-homework](week1-homework/) | Two FastAPI apps that store data in CSV files: a Course Enrollment API and an Inventory API. |
-| 2 | [week2-homework/Day3_Homework](week2-homework/Day3_Homework/) | An Invoice API with approval routing, split into four files by job. |
-| 2 | [week2-homework/expense_api](week2-homework/expense_api/) | Week 2 homework: an Expense Claims API that loads a CSV, validates it and serves it from PostgreSQL. Brief: [Week2_Homework.txt](week2-homework/Week2_Homework.txt). |
+| 1 | [week1](week1/) | Two FastAPI apps that store data in CSV files: a Course Enrollment API and an Inventory API. |
+| 2 | [week2/Day3](week2/Day3/) | An Invoice API with approval routing, split into four files by job. |
+| 2 | [week2/expense_api](week2/expense_api/) | Week 2: an Expense Claims API that loads a CSV, validates it and serves it from PostgreSQL. Brief: [Week2_Spec.txt](week2/Week2_Spec.txt). |
 
 ## Week 1: FastAPI + CSV
 
@@ -16,7 +16,7 @@ Weekly hands-on exercises for learning to build and ship small backend services 
 - **Activity 2:** Inventory API.
 - No database and no pandas. Each activity keeps its own CSV file.
 
-See the [Week 1 README](week1-homework/README.md) for setup and endpoints.
+See the [Week 1 README](week1/README.md) for setup and endpoints.
 
 ## Week 2, Day 3: Invoice API
 
@@ -38,11 +38,11 @@ Approval rules, checked in this order:
 
 Endpoints: `GET /invoices`, `GET /invoices/{id}`, `POST /invoices`, `DELETE /invoices/{id}`.
 
-The answers to the design questions and the test results are in [ANSWERS.md](week2-homework/Day3_Homework/invoice_api/ANSWERS.md).
+The answers to the design questions and the test results are in [ANSWERS.md](week2/Day3/invoice_api/ANSWERS.md).
 
-## Week 2 homework: Expense Claims API
+## Week 2: Expense Claims API
 
-A PostgreSQL-backed FastAPI service for company expense claims. The brief is in [Week2_Homework.txt](week2-homework/Week2_Homework.txt).
+A PostgreSQL-backed FastAPI service for company expense claims. The brief is in [Week2_Spec.txt](week2/Week2_Spec.txt).
 
 Data flow: `expenses.csv` -> `load_csv.py` -> `expenses.json` -> `seed_db.py` -> PostgreSQL -> API.
 
@@ -66,7 +66,7 @@ Approval rules, checked in this order:
 
 Endpoints: `GET /expenses`, `GET /expenses/{id}`, `POST /expenses`, `DELETE /expenses/{id}`.
 
-Setup, from `week2-homework/expense_api`:
+Setup, from `week2/expense_api`:
 
 ```
 pip install fastapi uvicorn pydantic psycopg python-dotenv
@@ -77,14 +77,14 @@ python seed_db.py
 uvicorn main:app --reload
 ```
 
-The answers to the written questions are in [ANSWERS.md](week2-homework/expense_api/ANSWERS.md). Table definition: [schema.sql](week2-homework/expense_api/data/schema.sql). An optional shortcut for seeding is [seed.sql](week2-homework/expense_api/data/seed.sql).
+The answers to the written questions are in [ANSWERS.md](week2/expense_api/ANSWERS.md). Table definition: [schema.sql](week2/expense_api/data/schema.sql). An optional shortcut for seeding is [seed.sql](week2/expense_api/data/seed.sql).
 
 ## Running a project
 
 Each project runs from its own folder. For example, for the Invoice API:
 
 ```
-cd week2-homework/Day3_Homework/invoice_api
+cd week2/Day3/invoice_api
 pip install fastapi uvicorn
 uvicorn main:app --reload
 ```
@@ -96,13 +96,13 @@ Then open http://127.0.0.1:8000/docs to try the endpoints.
 ```
 .
 ├── README.md
-├── week1-homework/
+├── week1/
 │   ├── activity_1/
 │   ├── activity_2/
 │   └── README.md
-└── week2-homework/
-    ├── Week2_Homework.txt
-    ├── Day3_Homework/
+└── week2/
+    ├── Week2_Spec.txt
+    ├── Day3/
     │   └── invoice_api/
     └── expense_api/
         └── data/

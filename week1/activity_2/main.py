@@ -1,4 +1,4 @@
-"""Activity 2 — Inventory API (TestLeaf FDE Week 1 Homework).
+"""Activity 2 — Inventory API (TestLeaf FDE Week 1).
 
 FastAPI app storing data in a CSV file (inventory.csv). No database, no
 pandas — plain Python ``csv`` DictReader / DictWriter only.

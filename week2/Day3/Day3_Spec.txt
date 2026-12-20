@@ -1,4 +1,4 @@
-# Day 3 Homework: Finish the Invoice API (no repository needed)
+# Day 3: Finish the Invoice API (no repository needed)
 
 **Time:** about 90 minutes. **Submit:** a zip of your project folder (or a GitHub repo link, optional).
 You do not need the class repository. Everything you need is in this file and in `data/invoices.json`.
@@ -13,7 +13,7 @@ You do not need the class repository. Everything you need is in this file and in
 | Storekeeper | `repository.py` | the only file that reads and writes the JSON |
 | Waiter | `main.py` | takes the request, delegates, replies |
 
-Today in class you built the store room, the form, the chef and the waiter. **Homework: build the storekeeper, and finish the waiter.**
+Today in class you built the store room, the form, the chef and the waiter. **Your task: build the storekeeper, and finish the waiter.**
 
 ## Step 0: Set up (10 min)
 
